@@ -1,0 +1,6 @@
+{
+  "name": "ClipGenius AI",
+  "description": "AI-powered video clipping studio that detects viral moments, generates animated captions, reframes for Shorts & Reels, and exports studio-ready clips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
